@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>Yume Cakes | Confeitaria e café na Jatiúca, Maceió</title>
+<meta name="description" content="Tortas, bolos, chá da tarde e cafés especiais na Jatiúca, em Maceió. Peça pelo WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,500;0,700;1,500&family=Epilogue:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="kit.css">
+<style>
+:root{--amb:#2f2531;--amb2:#3d3040;--porc:#cfe0e0;--car:#e2a766;--cacau:#6b3b22;--creme:#fbf5ec;--tx:#2a1d22;--m:22px}
+*{box-sizing:border-box;margin:0}
+html,body{overflow-x:clip}
+html{scroll-behavior:smooth}
+body{font:400 17px/1.6 Epilogue,sans-serif;color:var(--tx);background:var(--creme)}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3,.serif{font-family:Lora,serif;font-weight:700;line-height:1.08}
+a{color:inherit}
+.wrap{padding:84px var(--m)}
+.rot{font:700 12px/1 Epilogue;letter-spacing:.18em;text-transform:uppercase;color:var(--cacau);margin-bottom:16px;display:block}
+.dk .rot{color:var(--car)}
+h2{font-size:clamp(34px,8vw,56px);margin-bottom:22px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 26px;background:var(--car);color:var(--amb);font:700 16px Epilogue;text-decoration:none;border-radius:4px}
+.btn.o{background:transparent;color:#fff;border:1.5px solid #fff8}
+.dk{background:var(--amb);color:var(--creme)}
+/* topo */
+.top{background:var(--amb);color:var(--creme)}
+.top .foto{aspect-ratio:1200/1029;overflow:hidden}
+.top .foto img{width:100%;height:100%;object-fit:cover}
+.top .tx{padding:44px var(--m) 70px}
+.top h1{font-size:clamp(46px,13vw,92px);margin-bottom:18px}
+.top h1 em{font-style:italic;color:var(--car);font-weight:500}
+.top p{max-width:34em;opacity:.9;margin-bottom:30px;font-size:18px}
+.bt{display:flex;flex-wrap:wrap;gap:12px}
+.top nav{display:flex;justify-content:space-between;align-items:center;padding:18px var(--m);font:700 13px Epilogue;letter-spacing:.14em;text-transform:uppercase}
+.top nav a:first-child{font:italic 700 24px Lora;letter-spacing:0;text-transform:none}
+.top nav .btn{min-height:40px;padding:0 16px;font-size:13px}
+/* faixa */
+.faixa{background:var(--porc);padding:34px var(--m);display:flex;flex-wrap:wrap;gap:22px 40px;align-items:center;justify-content:center;text-align:center}
+.faixa b{font:700 52px Lora;color:var(--cacau);line-height:1;display:block}
+.faixa span{font-size:14px;text-transform:uppercase;letter-spacing:.1em}
+/* vitrine */
+.cards{display:grid;grid-template-columns:minmax(0,1fr);gap:46px;margin-top:34px}
+.card{display:flex;flex-direction:column;min-width:0}
+.card .pic img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:2px;box-shadow:12px 12px 0 var(--porc)}
+.card .ct{padding:26px 0 0}
+.card .n{font:italic 500 22px Lora;color:var(--cacau)}
+.card h3{font-size:30px;margin:6px 0 10px}
+.card p{margin-bottom:20px;max-width:30em}
+.peca{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;background:var(--amb);color:var(--creme);text-decoration:none;font:700 15px Epilogue;border-radius:4px}
+/* casa */
+.casa .gr{display:grid;grid-template-columns:minmax(0,1fr);gap:28px}
+.casa .pic img{width:100%;max-height:640px;object-fit:cover}
+.casa p{margin-bottom:16px;max-width:32em;opacity:.92}
+.casa .logo{margin-top:30px}
+.casa .logo img{width:100%;aspect-ratio:1;object-fit:cover}
+/* frase */
+.frase{background:var(--cacau);color:var(--creme);padding:90px var(--m);text-align:center}
+.frase p{font:italic 500 clamp(30px,7.4vw,54px)/1.2 Lora;max-width:18em;margin:0 auto}
+/* galeria */
+.gal{display:grid;grid-template-columns:minmax(0,1fr);gap:22px;margin-top:30px}
+.gal figure{margin:0}
+.gal img{width:100%;aspect-ratio:1;object-fit:cover}
+.gal figcaption{font:italic 500 18px Lora;color:var(--cacau);padding-top:10px}
+/* depoimentos */
+.dep{background:var(--porc)}
+.dep blockquote{background:var(--creme);padding:28px;margin-top:22px;font-size:16px;border-left:6px solid var(--car)}
+.dep cite{display:block;margin-top:14px;font:700 14px Epilogue;font-style:normal;color:var(--cacau)}
+/* pedido */
+form fieldset{border:0;padding:0;display:grid;gap:10px;margin:20px 0}
+form legend{font:700 22px Lora;margin-bottom:12px}
+form label:has(input[type=checkbox]){display:flex;align-items:center;padding:0 18px;border:1.5px solid #fff5;border-radius:4px}
+form label:has(input[type=checkbox]:checked){background:var(--car);color:var(--amb);border-color:var(--car)}
+form label:has(:focus-visible){outline:3px solid #fff;outline-offset:2px}
+form input[type=text]{margin:8px 0 18px;padding:0 14px;border-radius:4px;border:0;font-family:inherit}
+form [data-msg]{background:#ffffff14;padding:16px;border-radius:4px;margin-bottom:20px;font-size:15px}
+form .btn{width:100%}
+/* duvidas */
+details{border-bottom:1.5px solid #2a1d2233}
+summary{font:700 20px Lora;padding:14px 0}
+details p{padding:0 0 20px;max-width:34em}
+/* horario */
+.hor table{width:100%;border-collapse:collapse;margin:20px 0 34px}
+.hor td{padding:13px 0;border-bottom:1px solid #fff3;font-size:17px}
+.hor td:last-child{text-align:right;font-weight:700}
+.hor address{font-style:normal;margin-bottom:26px}
+footer{background:#241b26;color:#fbf5ecaa;padding:34px var(--m) 130px;font-size:14px;text-align:center}
+.fixo{position:fixed;left:14px;right:14px;bottom:14px;z-index:9;transform:translateY(170%);transition:transform .3s;box-shadow:0 8px 24px #0006}
+.fixo.on{transform:none}
+@media(min-width:900px){
+ :root{--m:max(48px,calc((100vw - 1120px)/2))}
+ .top{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);grid-template-rows:auto 1fr;min-height:100vh}
+ .top nav{grid-column:1/3;grid-row:1}
+ .top .foto{grid-column:2;grid-row:1/3;aspect-ratio:auto;height:100%}
+ .top .tx{grid-column:1;grid-row:2;align-self:center}
+ .cards{grid-template-columns:repeat(6,minmax(0,1fr));gap:60px 36px}
+ .card:nth-child(-n+2){grid-column:span 3}.card:nth-child(n+3){grid-column:span 2}
+ .casa .gr{grid-template-columns:1fr 1fr;gap:60px;align-items:start}
+ .gal{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .dep .l{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+ .fixo{display:none}
+}
+</style></head><body>
+<header class="top">
+ <nav><a href="#">Yume</a><a data-btn data-botao-topo class="btn" href="https://wa.me/5582996143700?text=Oi%2C%20Yume%20Cakes%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Pedir</a></nav>
+ <div class="foto"><img src="img/hero.jpg" alt="Fatia de torta banoffee com cacau, creme e banana em prato de porcelana"></div>
+ <div class="tx">
+  <h1 data-abre="0">Torta, café<br>e <em>chá da tarde</em></h1>
+  <p data-abre="1">A Yume Cakes é confeitaria e café na Jatiúca, em Maceió. Fatias, tortas, docinhos de vitrine e cafés especiais, em um salão claro e aconchegante.</p>
+  <div class="bt" data-cta-topo data-abre="2"><a data-btn class="btn" href="https://wa.me/5582996143700?text=Oi%2C%20Yume%20Cakes%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Fazer um pedido</a><a data-btn class="btn o" href="#vitrine">Ver a vitrine</a></div>
+ </div>
+</header>
+<div class="faixa"><div><b>4,6</b><span>nota no Google</span></div><div><b>244</b><span>avaliações</span></div><div><b>Jatiúca</b><span>Maceió, AL</span></div></div>
+<section class="wrap" id="vitrine"><span class="rot">A vitrine</span><h2>O que sai do balcão</h2><p>Cinco jeitos de começar. Toque em pedir e a conversa no WhatsApp já abre com o item escolhido.</p>
+<div class="cards"><article class="card" data-entra="foto"><div class="pic"><img src="img/redvelvet.jpg" alt="Red velvet" loading="lazy"></div><div class="ct"><span class="n">01</span><h3>Red velvet</h3><p>Camadas vermelhas e creme, servida em prato branco.</p><a data-btn class="peca" href="https://wa.me/5582996143700?text=Oi%2C%20Yume%20Cakes%21%20Vim%20pelo%20site%20e%20quero%20pedir%20a%20fatia%20de%20red%20velvet.%20Qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article><article class="card" data-entra="foto"><div class="pic"><img src="img/cha.jpg" alt="Chá da tarde em torre" loading="lazy"></div><div class="ct"><span class="n">02</span><h3>Chá da tarde em torre</h3><p>A torre de três andares com doces, salgados e muffin, com bebida ao lado.</p><a data-btn class="peca" href="https://wa.me/5582996143700?text=Oi%2C%20Yume%20Cakes%21%20Vim%20pelo%20site%20e%20quero%20saber%20do%20ch%C3%A1%20da%20tarde%20em%20torre.%20Como%20funciona%20e%20qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article><article class="card" data-entra="foto"><div class="pic"><img src="img/capp.jpg" alt="Cappuccino" loading="lazy"></div><div class="ct"><span class="n">03</span><h3>Cappuccino</h3><p>Servido em copo de vidro duplo, sobre pires de madeira.</p><a data-btn class="peca" href="https://wa.me/5582996143700?text=Oi%2C%20Yume%20Cakes%21%20Vim%20pelo%20site%20e%20quero%20pedir%20um%20cappuccino.%20Qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article><article class="card" data-entra="foto"><div class="pic"><img src="img/doces.jpg" alt="Vitrine de doces e tortas" loading="lazy"></div><div class="ct"><span class="n">04</span><h3>Vitrine de doces e tortas</h3><p>Fatias, tortas e docinhos expostos na vitrine do balcão.</p><a data-btn class="peca" href="https://wa.me/5582996143700?text=Oi%2C%20Yume%20Cakes%21%20Vim%20pelo%20site%20e%20quero%20saber%20o%20que%20tem%20hoje%20na%20vitrine.%20Qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article><article class="card" data-entra="foto"><div class="pic"><img src="img/g-suco.jpg" alt="Cafés e bebidas à mesa" loading="lazy"></div><div class="ct"><span class="n">05</span><h3>Cafés e bebidas à mesa</h3><p>Café coado no copo e suco gelado, no ambiente claro da casa.</p><a data-btn class="peca" href="https://wa.me/5582996143700?text=Oi%2C%20Yume%20Cakes%21%20Vim%20pelo%20site%20e%20quero%20saber%20das%20bebidas.%20O%20que%20tem%20hoje%20e%20qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article></div></section>
+<section class="wrap dk casa"><div class="gr"><div data-entra="foto"><div class="pic"><img src="img/casa.jpg" alt="Balcão e vitrine da Yume Cakes com prateleiras ao fundo" loading="lazy"></div></div>
+<div><span class="rot">A casa</span><h2>Balcão cor de ameixa, salão claro</h2><p>Quem entra encontra a vitrine de vidro logo à frente, com o balcão escuro e o piso de madeira. Mais ao fundo ficam as mesas, claras e arejadas.</p><p>Os clientes descrevem o lugar como aconchegante, bonito e climatizado.</p>
+<div class="logo" data-entra="foto"><div class="pic"><img src="img/logo.jpg" alt="Balcão com a marca Yume Cakes" loading="lazy"></div></div></div></div></section>
+<section class="frase"><p data-palavras>Um lugar para todos os momentos, do café da manhã de fim de semana ao chá da tarde.</p></section>
+<section class="wrap"><span class="rot">Galeria</span><h2>Mais de perto</h2>
+<div class="gal"><figure data-entra="foto"><div class="pic"><img src="img/g-creme.jpg" alt="Torta de creme com banana e caramelo ao lado de um cappuccino" loading="lazy"></div><figcaption>Torta e cappuccino</figcaption></figure>
+<figure data-entra="foto"><div class="pic"><img src="img/g-vitrine.jpg" alt="Prateleiras da vitrine com sobremesas" loading="lazy"></div><figcaption>Sobremesas na vitrine</figcaption></figure>
+<figure data-entra="foto"><div class="pic"><img src="img/g-prat.jpg" alt="Salão com prateleiras e bolo decorado ao fundo" loading="lazy"></div><figcaption>O salão</figcaption></figure>
+</div></section>
+<section class="wrap dep"><span class="rot">Quem foi</span><h2>Quem deu 5 estrelas</h2><div class="l">
+<blockquote>Um lugar muito aconchegante e especial em todos os detalhes, faz você se sentir abraçado. As comidas são muito saborosas e bem apresentadas, além de ter muitas opções de cafés especiais que dispensam comentários.<br>Simplesmente um lugar para todos os momentos! 💎💎💎<cite>Ronald S., no Google</cite></blockquote>
+<blockquote>O ambiente é bonito e agradável, o serviço eficiente e acolhedor. As sobremesas que escolhemos estavam deliciosas. Adoramos ter descoberto esse lugar um pouco escondido, mas que vale muito a visita.<cite>Isabella M., no Google</cite></blockquote>
+<blockquote>O lugar é incrível, com uma vibe muito tranquila, climatizado e muito bonito. Os atendentes são super atenciosos e a comida é incrível. Melhor croque madame que eu já comi na vida, mas o sonho de morango e nata não se compara, compramos vários para comer em casa! Nenhuma comida é mediana, é tudo excelente. Sem dúvidas foi o melhor achado de Maceió inteira. Voltaremos sempre!<cite>André G., no Google</cite></blockquote></div></section>
+<section class="wrap dk" id="pedido"><span class="rot">Monte o pedido</span><h2>O que vai hoje?</h2>
+<form data-pedido="5582996143700" data-oi="Oi, Yume Cakes! Vim pelo site e quero" data-verbo="pedir" data-vazio="fazer um pedido" data-fim="O que tem hoje e qual o valor?">
+<fieldset><legend>Marque o que quer</legend>
+<label><input type="checkbox" value="torta banoffee">Torta banoffee</label>
+<label><input type="checkbox" value="red velvet">Red velvet</label>
+<label><input type="checkbox" value="chá da tarde em torre">Chá da tarde em torre</label>
+<label><input type="checkbox" value="cappuccino">Cappuccino</label>
+<label><input type="checkbox" value="doces da vitrine">Doces da vitrine</label></fieldset>
+<label for="det">Algum detalhe? (opcional)</label><input id="det" type="text" maxlength="160" placeholder="Para quando, para quantas pessoas">
+<p data-msg aria-live="polite">Oi, Yume Cakes! Vim pelo site e quero fazer um pedido.</p>
+<a data-btn data-envia class="btn" href="https://wa.me/5582996143700" target="_blank" rel="noopener">Enviar no WhatsApp</a></form></section>
+<section class="wrap"><span class="rot">Dúvidas</span><h2>Antes de pedir</h2>
+<details><summary>Como faço um pedido?</summary><p>Marque os itens no "Monte o pedido" ou toque em pedir em qualquer item da vitrine. A conversa abre no WhatsApp da Yume com a mensagem pronta.</p></details>
+<details><summary>Quanto custa?</summary><p>Os valores são passados na conversa pelo WhatsApp.</p></details>
+<details><summary>Tem entrega?</summary><p>Pergunte no WhatsApp.</p></details>
+<details><summary>Qual o horário?</summary><p>De terça a sexta, das 13h às 21h (quarta abre às 13h30). Sábado e domingo, das 9h às 21h. Segunda a casa fecha.</p></details>
+<details><summary>Onde fica?</summary><p>Av. Luiz Ramalho de Castro, 525, Jatiúca, Maceió - AL.</p></details>
+<details><summary>Posso encomendar um bolo?</summary><p>Pergunte no WhatsApp.</p></details></section>
+<section class="wrap dk hor" id="horario"><span class="rot">Horário e endereço</span><h2>Venha tomar um café</h2>
+<address>Av. Luiz Ramalho de Castro, 525<br>Jatiúca, Maceió - AL, 57036-380</address>
+<table><tr><td>Segunda</td><td>Fechado</td></tr><tr><td>Terça</td><td>13:00 – 21:00</td></tr><tr><td>Quarta</td><td>13:30 – 21:00</td></tr><tr><td>Quinta</td><td>13:00 – 21:00</td></tr><tr><td>Sexta</td><td>13:00 – 21:00</td></tr><tr><td>Sábado</td><td>09:00 – 21:00</td></tr><tr><td>Domingo</td><td>09:00 – 21:00</td></tr></table>
+<a data-btn class="btn" href="https://wa.me/5582996143700?text=Oi%2C%20Yume%20Cakes%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Pedir no WhatsApp</a></section>
+<footer>Yume Cakes · @yume.cakes · (82) 99614-3700</footer>
+<a data-btn class="btn fixo" href="https://wa.me/5582996143700?text=Oi%2C%20Yume%20Cakes%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Pedir no WhatsApp</a>
+<script>addEventListener('scroll',function(){document.querySelector('.fixo').classList.toggle('on',scrollY>700)},{passive:true})</script>
+<script src="kit.js" defer></script>
+</body></html>
